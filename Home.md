@@ -11,7 +11,7 @@ This version
 
 This is a fork from [roots/sage](https://github.com/roots/sage).
 
-This is a sass friendly version of sass, just follow few of instructions and you can enjoy composing CSS with the help of SASS.
+This is a sass friendly version of sage, just follow few of instructions and you can enjoy composing CSS with the help of SASS.
 
 
 ### SASS
